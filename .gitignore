@@ -1,0 +1,13 @@
+# IntelliJ / IDE
+.idea/
+*.iml
+
+# Backend
+leave-management-backend/target/
+
+# Frontend
+leave-management-frontend/node_modules/
+leave-management-frontend/.next/
+
+# OS
+.DS_Store
