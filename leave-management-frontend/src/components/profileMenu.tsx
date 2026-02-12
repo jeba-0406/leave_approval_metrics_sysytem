@@ -32,7 +32,7 @@ const ProfileMenu = () => {
         <div className="flex items-center gap-4 bg-gray-100 px-4 py-2 rounded-lg">
             <div className="text-sm">
                 <p className="font-semibold">{auth.email}</p>
-                <p className="text-gray-700">{auth.role}</p>
+                <p className="text-gray-700 ">{auth.role}</p>
             </div>
 
             <button

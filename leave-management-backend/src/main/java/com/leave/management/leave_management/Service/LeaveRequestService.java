@@ -24,7 +24,6 @@ public class LeaveRequestService {
     public LeaveRequest applyLeave(String email, LeaveRequestDto dto) {
         User user = userRepo.findByEmail(email)
                 .orElseThrow(() -> new RuntimeException("User not found"));
-
         LeaveRequest leave = new LeaveRequest();
         leave.setUser(user);
         leave.setStartDate(dto.startDate);
